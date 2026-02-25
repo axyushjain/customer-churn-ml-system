@@ -12,7 +12,7 @@ This project predicts whether a customer will churn using Machine Learning.
 
 # Tech Stack
 - Python
-- Postgressql
+- Sql
 - Pandas
 - Scikit-learn
 - Streamlit
